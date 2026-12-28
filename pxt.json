@@ -5,9 +5,9 @@
     "license": "MIT",
     "dependencies": {
         "core": "*",
-        "OLED": "github:Tinkertanker/pxt-oled-ssd1306",
-        "RTC1307": "github:Tinkertanker/pxt-realtimeclock-ds1307",
-        "ESP8266_IoT": "github:elecfreaks/pxt-esp8266iot"
+        "OLED": "github:pnavoy-cpu/pxt-oled-ssd1306",
+        "RTC1307": "github:pnavoy-cpu/pxt-realtimeclock-ds1307",
+        "ESP8266_IoT": "github:pnavoy-cpu/pxt-esp8266iot"
     },
     "files": [
         "environment.ts",
