@@ -12,7 +12,9 @@
     "files": [
         "environment.ts",
         "README.md",
-        "_locales/zh/Environment-and-Science-IoT-strings.json"
+        "_locales/zh/Environment-and-Science-IoT-strings.json",
+        "_locales/sk/Environment-and-Science-IoT-strings.json",
+        "_locales/sk/Environment-and-Science-IoT-jsdoc-strings.json"
     ],
     "testFiles": [
         "tests.ts"
